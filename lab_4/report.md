@@ -54,4 +54,5 @@ SINR	mean(sig) / mean(noise)
 ![alt text](image-6.png)
 
 Измерения с нулевым усилением антенны
+
 ![alt text](image-7.png)
